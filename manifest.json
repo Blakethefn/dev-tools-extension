@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Dev Tools Panel",
+  "version": "1.0",
+  "description": "Overlay showing FPS, LCP, CLS, and other performance metrics on any page.",
+  "permissions": ["storage", "tabs"],
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Dev Tools Panel",
+    "default_icon": {
+      "16": "icon.png",
+      "48": "icon.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

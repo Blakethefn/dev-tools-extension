@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      width: 220px;
+      background: #0d0d0d;
+      font: 11px/1.4 Consolas, "Courier New", monospace;
+      color: #555;
+    }
+
+    .header {
+      padding: 0.75rem 1rem 0.6rem;
+      border-bottom: 1px solid #1e1e1e;
+    }
+
+    .title {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #444;
+    }
+
+    .subtitle {
+      font-size: 10px;
+      color: #333;
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .body {
+      padding: 0.75rem 1rem;
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .label {
+      font-size: 10px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #555;
+    }
+
+    .status {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      color: #00ff41;
+    }
+
+    .status.off {
+      color: #333;
+    }
+
+    .toggle {
+      margin-top: 0.6rem;
+      width: 100%;
+      padding: 0.5rem;
+      background: #111;
+      border: 1px solid #2a2a2a;
+      border-radius: 3px;
+      color: #00ff41;
+      font: 11px/1 Consolas, "Courier New", monospace;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .toggle:hover {
+      background: #161616;
+      border-color: #00ff41;
+    }
+
+    .toggle.off {
+      color: #444;
+      border-color: #222;
+    }
+
+    .toggle.off:hover {
+      border-color: #555;
+      color: #888;
+    }
+
+    .reset {
+      margin-top: 0.4rem;
+      width: 100%;
+      padding: 0.5rem;
+      background: #111;
+      border: 1px solid #2a2a2a;
+      border-radius: 3px;
+      color: #555;
+      font: 11px/1 Consolas, "Courier New", monospace;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s, color 0.15s;
+    }
+
+    .reset:hover {
+      background: #161616;
+      border-color: #555;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="title">Dev Tools</div>
+    <div class="subtitle" id="domain">—</div>
+  </div>
+  <div class="body">
+    <div class="row">
+      <span class="label">Panel</span>
+      <span class="status" id="status">ON</span>
+    </div>
+    <button class="toggle" id="toggle">Hide Panel</button>
+    <button class="reset" id="reset">Reset Metrics</button>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

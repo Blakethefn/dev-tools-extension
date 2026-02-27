@@ -1,0 +1,76 @@
+#dev-tools-panel {
+  position: fixed;
+  left: 1rem;
+  bottom: 1rem;
+  z-index: 20000;
+  width: min(280px, calc(100vw - 2rem));
+  padding: 0.75rem 1rem;
+  border-radius: 4px;
+  border: 1px solid #2a2a2a;
+  border-top: 2px solid #00ff41;
+  background: #0d0d0d;
+  color: #888;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.8), 0 0 0 1px #111;
+  font: 11px/1.4 Consolas, "Courier New", monospace;
+}
+
+#dev-tools-panel .dev-tools-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.6rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #1e1e1e;
+}
+
+#dev-tools-panel .dev-tools-title {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+#dev-tools-panel .dev-tools-reset {
+  padding: 0.15rem 0.4rem;
+  background: transparent;
+  border: 1px solid #2a2a2a;
+  border-radius: 3px;
+  color: #555;
+  font: 9px/1 Consolas, "Courier New", monospace;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+#dev-tools-panel .dev-tools-reset:hover {
+  border-color: #555;
+  color: #888;
+}
+
+#dev-tools-panel .dev-tools-grid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.3rem 1rem;
+  margin: 0;
+}
+
+#dev-tools-panel dt {
+  margin: 0;
+  color: #fff;
+  font-size: 10px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  align-self: center;
+}
+
+#dev-tools-panel dd {
+  margin: 0;
+  text-align: right;
+  font-weight: 700;
+  font-size: 12px;
+  color: #00ff41;
+  letter-spacing: 0.02em;
+}
